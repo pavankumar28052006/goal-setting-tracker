@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env.local
+
+# Secrets — DO NOT commit real credentials
+# The .env file below has only safe defaults for demo
+# backend/.env  ← uncomment this to exclude real .env in production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Logs
+*.log
+pip-log.txt
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# MongoDB local data
+data/
